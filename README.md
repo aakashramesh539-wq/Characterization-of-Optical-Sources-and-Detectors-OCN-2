@@ -81,6 +81,10 @@ Key points:
 
 
 ---
+# GRAPH:
+<img width="1001" height="1280" alt="image" src="https://github.com/user-attachments/assets/d780dfb7-f4f5-4cb6-8a30-42d19d759a38" />
+
+
 
 ## RESULT
 - The VI characteristics of the fiber optic LED and LASER were studied.  
